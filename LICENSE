@@ -1,0 +1,23 @@
+Data files in this repository are distributed under the licenses of their sources.
+
+1. ko/ko.tsv, en/en.tsv
+   Derived from wordfreq 3.1.1 (https://github.com/rspeer/wordfreq) word frequency data
+   by Robyn Speer and contributors.
+   License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+   https://creativecommons.org/licenses/by-sa/4.0/legalcode
+   Changes: filtered and reformatted (word, frequency per billion words).
+
+2. ko/opendict-words.tsv, ko/ko-opendict.tsv, ko/ko-known.bin
+   Derived from Urimalsaem (우리말샘, https://opendict.korean.go.kr)
+   by the National Institute of Korean Language (국립국어원), downloaded 2026-12-13.
+   License: Creative Commons Attribution-ShareAlike 2.0 Korea (CC BY-SA 2.0 KR)
+   https://creativecommons.org/licenses/by-sa/2.0/kr/legalcode
+   Changes: headwords only (definitions and examples removed); phrases, idioms, proverbs and
+   entries that are only dialect / archaic / North Korean usage removed; part of speech and
+   sense counts kept; ko-opendict.tsv adds frequencies chosen by the chalkak project;
+   ko-known.bin stores 64-bit FNV-1a hashes of the headwords.
+
+You may share and adapt these files, including commercially, as long as you give appropriate
+credit, indicate changes, and distribute your contributions under the same license.
+
+The scripts in tools/ are part of the chalkak project and are provided for reproducibility.
