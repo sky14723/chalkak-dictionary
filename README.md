@@ -16,6 +16,18 @@ CC BY-SA 라이선스 조건에 따라 앱에 넣은 사전 데이터를 누구�
 - 우리말샘에서 뺀 것: 구·관용구·속담(띄어 쓴 말), 방언·옛말·북한어만 있는 말, 뜻풀이와 예문(단어만 씀).
 - wordfreq 데이터는 Google Books Ngrams, Wikipedia, OpenSubtitles, Reddit 등 여러 출처를 모은 것입니다.
 
+## 내려받는 사전 (`packs/`)
+
+한국어 사전만 앱에 들어 있고, 영어·일본어 사전은 그 키보드를 추가할 때 앱이 이 저장소의 `packs/<버전>/` 폴더에서 받습니다. 앱은 파일만 요청하고, 입력 내용이나 학습 자료는 보내지 않습니다.
+
+| 파일 | 내용 | 원본 | 라이선스 |
+|---|---|---|---|
+| `packs/1/en-base-0~3.clx` | 영어 단어 빈도 트라이 (`en.tsv`로 만듦) | wordfreq 3.1.1 `large_en` | CC BY-SA 4.0 |
+| `packs/1/ja-kanji.bin` | 가나→한자 변환 사전 | [Mozc](https://github.com/google/mozc) dictionary_oss + [SudachiDict](https://github.com/WorksApplications/SudachiDict) core | IPAdic·오키나와 사전 조건 + Apache 2.0 |
+| `packs/1/ja-conn.bin` | 품사 연결 비용 | Mozc connection_single_column.txt | IPAdic 조건 |
+
+저작권 표시와 무보증(NO WARRANTY) 조항은 `packs/1/DATA-LICENSE.txt`에 있습니다. 앱이 파일 크기와 SHA-256을 확인하므로, 파일을 바꿀 때는 기존 폴더를 고치지 말고 새 버전 폴더(`packs/2/`)를 만듭니다.
+
 ## 만드는 방법
 
 `tools/` 의 스크립트는 찰칵 앱 저장소의 것과 같습니다 (경로는 앱 저장소 기준).

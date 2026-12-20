@@ -1,11 +1,13 @@
 # 찰칵 개인정보 처리방침
 
-시행일: 2026년 12월 14일
+시행일: 2026년 12월 20일
 
 찰칵(이하 "앱")은 키보드 앱입니다. 앱 개발자는 이용자의 개인정보를 **수집하지 않습니다.**
 
 ## 1. 수집하는 정보
 없습니다. 앱과 키보드에는 개발자나 제3자의 서버로 데이터를 보내는 기능이 없고, 광고·분석·추적 도구도 들어 있지 않습니다.
+
+영어·일본어 키보드를 추가하면 앱이 그 언어 사전 파일을 GitHub(공개 저장소 sky14723/chalkak-dictionary)에서 내려받습니다. 이때 파일만 요청하고 입력 내용이나 학습 자료는 보내지 않습니다. GitHub은 일반 웹 접속처럼 접속 기록(IP 주소 등)을 남길 수 있으며 이는 GitHub의 개인정보 처리방침을 따릅니다. 키보드 자체는 인터넷에 접속하지 않습니다.
 
 ## 2. 기기 안에 저장하는 정보
 오타를 줄이기 위해 아래 자료를 **이용자의 기기 안에만** 저장합니다.
@@ -37,9 +39,11 @@ iOS 설정의 "전체 접근 허용"은 키보드와 앱이 같은 저장 공간
 
 # Chalkak Privacy Policy
 
-Effective: December 14, 2026
+Effective: December 20, 2026
 
 Chalkak is a keyboard app. The developer **does not collect any personal data**. The app and keyboard contain no code that sends data to the developer or any third party, and no advertising, analytics or tracking SDKs.
+
+When you add the English or Japanese keyboard, the app downloads that language's dictionary files from GitHub (public repository sky14723/chalkak-dictionary). Only the files are requested; nothing you type and no learned data is sent. GitHub may keep ordinary access logs (such as IP address) under GitHub's own privacy policy. The keyboard itself never connects to the internet.
 
 To reduce typos, the app stores per-key touch statistics, recent touch records, personal word counts, two-word sequence counts, chosen Japanese conversions, daily typing counts and settings **on your device only**. Full sentences are never stored.
 
