@@ -1,0 +1,8 @@
+English files: en-base-0.clx, en-base-1.clx, en-base-2.clx, en-base-3.clx
+
+Derived from wordfreq 3.1.1 (large_en) by Robyn Speer and contributors.
+Source: https://github.com/rspeer/wordfreq
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Changes: filtered to the top 60,000 English words, reformatted as words and frequency per billion, and packed into four binary indexed lexicon chunks for Chalkak. The derived chunks are licensed under the same CC BY-SA 4.0 license.
+The source TSV is in ../../en/en.tsv.
