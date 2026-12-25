@@ -406,6 +406,10 @@
     "ui.402": "No change",
     "ui.403": "App language",
     "ui.404": "Edit",
-    "ui.405": "Done"
+    "ui.405": "Done",
+    "ui.406": "Received touches / resolved keys",
+    "ui.407": "Touches observed at keyboard root",
+    "ui.408": "Estimated merged-touch recoveries",
+    "ui.409": "Missing characters at resolution"
   }
 }
