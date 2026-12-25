@@ -433,6 +433,7 @@
     "ui.429": "Refresh",
     "ui.430": "Some clipboard items exceed the size limit.",
     "ui.431": "Whitespace or line breaks",
-    "ui.432": "Back to keyboard"
+    "ui.432": "Back to keyboard",
+    "ui.433": "Report a bug / send feedback"
   }
 }
