@@ -426,6 +426,13 @@
     "ui.422": "Move right",
     "ui.423": "Previous word",
     "ui.424": "Next word",
-    "ui.425": "Delete word"
+    "ui.425": "Delete word",
+    "ui.426": "Clipboard",
+    "ui.427": "No text available on the clipboard.",
+    "ui.428": "Allow Full Access to use the clipboard.",
+    "ui.429": "Refresh",
+    "ui.430": "Some clipboard items exceed the size limit.",
+    "ui.431": "Whitespace or line breaks",
+    "ui.432": "Back to keyboard"
   }
 }
