@@ -410,6 +410,22 @@
     "ui.406": "Received touches / resolved keys",
     "ui.407": "Touches observed at keyboard root",
     "ui.408": "Estimated merged-touch recoveries",
-    "ui.409": "Missing characters at resolution"
+    "ui.409": "Missing characters at resolution",
+    "ui.410": "German",
+    "ui.411": "German QWERTZ",
+    "ui.412": "Toolbar",
+    "ui.413": "Enable toolbar",
+    "ui.414": "Korean/English conversion",
+    "ui.415": "Edit text",
+    "ui.416": "Restore deletion",
+    "ui.417": "Input lock",
+    "ui.418": "Default display",
+    "ui.419": "Suggestions",
+    "ui.420": "Toolbar features",
+    "ui.421": "Move left",
+    "ui.422": "Move right",
+    "ui.423": "Previous word",
+    "ui.424": "Next word",
+    "ui.425": "Delete word"
   }
 }
