@@ -1,0 +1,3 @@
+# Chalkak app UI language packs (schema 1)
+
+Text-only Korean (`ko.json`), English (`en.json`), and Japanese (`ja.json`) translations for the host application's menus, settings, labels, accessibility labels, and diagnostics. These files are independent of the input dictionary packs. Each JSON document contains `schema`, `language`, and `strings`; numbered placeholders such as `{0}` are positional values and must be preserved. Stable IDs must not be reused. The app validates exact schema coverage and SHA-256 before activating a pack. The app pins a pack release commit to ensure reproducible compatibility. No executable code or personal data is included.
