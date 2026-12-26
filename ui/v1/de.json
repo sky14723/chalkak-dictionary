@@ -457,6 +457,11 @@
     "ui.453": "Wortvorschläge und Werkzeugleiste",
     "ui.454": "Tasten im Adressfeld",
     "ui.455": ".com-Taste anzeigen",
-    "ui.456": "/-Taste anzeigen"
+    "ui.456": "/-Taste anzeigen",
+    "ui.457": "Keine Einträge in der Zwischenablage verfügbar.",
+    "ui.458": "Bild kopieren",
+    "ui.459": "Bilder werden geladen…",
+    "ui.460": "Einige Bilder konnten wegen ihrer Größe oder ihres Formats nicht angezeigt werden.",
+    "ui.461": "Bild kopiert. Füge es in das Eingabefeld ein."
   }
 }

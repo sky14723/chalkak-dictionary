@@ -457,6 +457,11 @@
     "ui.453": "Word suggestions and toolbar",
     "ui.454": "Address field keys",
     "ui.455": "Show .com key",
-    "ui.456": "Show / key"
+    "ui.456": "Show / key",
+    "ui.457": "No items available on the clipboard.",
+    "ui.458": "Copy image",
+    "ui.459": "Loading images…",
+    "ui.460": "Some images could not be displayed (size or format limit).",
+    "ui.461": "Image copied. Paste it into the input field."
   }
 }
