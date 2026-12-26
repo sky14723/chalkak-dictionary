@@ -462,6 +462,13 @@
     "ui.458": "Bild kopieren",
     "ui.459": "Bilder werden geladen…",
     "ui.460": "Einige Bilder konnten wegen ihrer Größe oder ihres Formats nicht angezeigt werden.",
-    "ui.461": "Bild kopiert. Füge es in das Eingabefeld ein."
+    "ui.461": "Bild kopiert. Halten Sie ein Eingabefeld, das Bilder unterstützt, gedrückt und tippen Sie auf „Einsetzen“.",
+    "ui.462": "Auch „Aus anderen Apps einsetzen“ erlauben",
+    "ui.463": "Dies ist nötig, um kopierte Inhalte in der Zwischenablage der Symbolleiste anzuzeigen. Die Option erscheint erst in den Einstellungen, nachdem Chalkak (찰칵) die Zwischenablage einmal gelesen hat.\n\n1. Kopieren Sie Text in einer anderen App.\n2. Öffnen Sie die Zwischenablage in der Symbolleiste der Chalkak-Tastatur. Falls iOS nachfragt, erlauben Sie das Einsetzen.\n3. Einstellungen > Apps > Chalkak (찰칵) > Aus anderen Apps einsetzen > Erlauben\n\nBei „Fragen“ kann iOS bei jedem Einsetzen nachfragen. Die App kann diese Einstellung nicht selbst prüfen. Tippen Sie nach der Änderung unten auf „Bereits aktiviert“.",
+    "ui.464": "Status der Zwischenablage",
+    "ui.465": "3. Einstellungen > Apps > Chalkak (찰칵) > Aus anderen Apps einsetzen > Erlauben (erscheint, nachdem Sie die Zwischenablage einmal geöffnet haben)",
+    "ui.466": "Nicht lesbar",
+    "ui.467": "Die kopierten Inhalte konnten nicht gelesen werden. Setzen Sie unter Einstellungen > Apps > Chalkak (찰칵) die Option „Aus anderen Apps einsetzen“ auf „Erlauben“.",
+    "ui.468": "Chalkak-Einstellungen"
   }
 }

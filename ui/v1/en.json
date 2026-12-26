@@ -462,6 +462,13 @@
     "ui.458": "Copy image",
     "ui.459": "Loading images…",
     "ui.460": "Some images could not be displayed (size or format limit).",
-    "ui.461": "Image copied. Paste it into the input field."
+    "ui.461": "Image copied. Touch and hold an input field that accepts images, then tap Paste.",
+    "ui.462": "Also allow Paste from Other Apps",
+    "ui.463": "This is needed to show copied content in the toolbar clipboard. The option appears in Settings only after Chalkak (찰칵) has read the clipboard once.\n\n1. Copy some text in another app.\n2. Open Clipboard from the Chalkak (찰칵) keyboard toolbar. If iOS asks for permission, tap Allow Paste.\n3. Settings > Apps > Chalkak (찰칵) > Paste from Other Apps > Allow\n\nIf it is set to Ask, iOS may ask each time you paste. The app cannot check this setting itself, so tap “Already enabled” below after changing it.",
+    "ui.464": "Clipboard read status",
+    "ui.465": "3. Settings > Apps > Chalkak (찰칵) > Paste from Other Apps > Allow (appears after you open Clipboard once)",
+    "ui.466": "Could not read",
+    "ui.467": "Could not read the copied content. In Settings > Apps > Chalkak (찰칵), set Paste from Other Apps to Allow.",
+    "ui.468": "Chalkak settings"
   }
 }
