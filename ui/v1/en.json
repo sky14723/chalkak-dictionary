@@ -454,6 +454,9 @@
     "ui.450": "Select a row, then tap a symbol to add it. Previously used symbols are also available here.",
     "ui.451": "Reset all symbols",
     "ui.452": "Cancel",
-    "ui.453": "Word suggestions and toolbar"
+    "ui.453": "Word suggestions and toolbar",
+    "ui.454": "Address field keys",
+    "ui.455": "Show .com key",
+    "ui.456": "Show / key"
   }
 }

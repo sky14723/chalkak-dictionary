@@ -454,6 +454,9 @@
     "ui.450": "Wähle eine Reihe und tippe auf ein Symbol, um es hinzuzufügen. Frühere Symbole stehen hier ebenfalls zur Verfügung.",
     "ui.451": "Alle Symbole zurücksetzen",
     "ui.452": "Abbrechen",
-    "ui.453": "Wortvorschläge und Werkzeugleiste"
+    "ui.453": "Wortvorschläge und Werkzeugleiste",
+    "ui.454": "Tasten im Adressfeld",
+    "ui.455": ".com-Taste anzeigen",
+    "ui.456": "/-Taste anzeigen"
   }
 }
