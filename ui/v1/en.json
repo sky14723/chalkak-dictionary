@@ -469,6 +469,13 @@
     "ui.465": "3. Settings > Apps > Chalkak (찰칵) > Paste from Other Apps > Allow (appears after you open Clipboard once)",
     "ui.466": "Could not read",
     "ui.467": "Could not read the copied content. In Settings > Apps > Chalkak (찰칵), set Paste from Other Apps to Allow.",
-    "ui.468": "Chalkak settings"
+    "ui.468": "Chalkak settings",
+    "ui.469": "Keep clipboard history",
+    "ui.470": "Collect when the keyboard opens",
+    "ui.471": "Items shown when you open Clipboard are kept only on this device: the latest 30 (up to 10 images) for 7 days. They are not added to iCloud or backups. Turning history off also deletes the saved items.\n\nOnly the last item copied while the keyboard was closed can be read. With automatic collection on, iOS shows a paste notice when you open the keyboard after copying something new. Allow Paste from Other Apps first.",
+    "ui.472": "Delete all clipboard history",
+    "ui.473": "Delete items",
+    "ui.474": "Tap items to delete",
+    "ui.475": "Delete all clipboard history?"
   }
 }

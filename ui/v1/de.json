@@ -469,6 +469,13 @@
     "ui.465": "3. Einstellungen > Apps > Chalkak (찰칵) > Aus anderen Apps einsetzen > Erlauben (erscheint, nachdem Sie die Zwischenablage einmal geöffnet haben)",
     "ui.466": "Nicht lesbar",
     "ui.467": "Die kopierten Inhalte konnten nicht gelesen werden. Setzen Sie unter Einstellungen > Apps > Chalkak (찰칵) die Option „Aus anderen Apps einsetzen“ auf „Erlauben“.",
-    "ui.468": "Chalkak-Einstellungen"
+    "ui.468": "Chalkak-Einstellungen",
+    "ui.469": "Verlauf der Zwischenablage behalten",
+    "ui.470": "Beim Öffnen der Tastatur automatisch sammeln",
+    "ui.471": "Inhalte, die beim Öffnen der Zwischenablage angezeigt werden, bleiben nur auf diesem Gerät gespeichert: die letzten 30 (höchstens 10 Bilder) für 7 Tage. Sie werden nicht in iCloud oder Backups aufgenommen. Beim Ausschalten werden die gespeicherten Inhalte gelöscht.\n\nVon Inhalten, die bei geschlossener Tastatur kopiert wurden, kann nur der letzte gelesen werden. Beim automatischen Sammeln zeigt iOS einen Einsetzen-Hinweis an, wenn Sie nach dem Kopieren die Tastatur öffnen. Erlauben Sie zuerst „Aus anderen Apps einsetzen“.",
+    "ui.472": "Gesamten Verlauf löschen",
+    "ui.473": "Einträge löschen",
+    "ui.474": "Zum Löschen antippen",
+    "ui.475": "Gesamten Verlauf der Zwischenablage löschen?"
   }
 }
