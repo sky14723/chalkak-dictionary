@@ -434,6 +434,26 @@
     "ui.430": "Einige Einträge überschreiten die Größenbeschränkung.",
     "ui.431": "Leerzeichen oder Zeilenumbrüche",
     "ui.432": "Zurück zur Tastatur",
-    "ui.433": "Fehler melden / Feedback geben"
+    "ui.433": "Fehler melden / Feedback geben",
+    "ui.434": "Wortvorschläge anzeigen",
+    "ui.435": "Symbole bearbeiten",
+    "ui.436": "Seite {0}",
+    "ui.437": "Symbolreihe {0}",
+    "ui.438": "Seite hinzufügen",
+    "ui.439": "Seite nach vorne verschieben",
+    "ui.440": "Seite nach hinten verschieben",
+    "ui.441": "Seite löschen",
+    "ui.442": "Tippe auf ein Symbol und dann auf ein anderes, um deren Positionen zu tauschen. Ziffern- und Funktionstasten sind fest.",
+    "ui.443": "Zielseite",
+    "ui.444": "Zielreihe",
+    "ui.445": "Ausgewähltes Symbol verschieben",
+    "ui.446": "Ausgewähltes Symbol entfernen",
+    "ui.447": "Symbole hinzufügen",
+    "ui.448": "Ein eigenes Symbol eingeben",
+    "ui.449": "Eigenes Symbol hinzufügen",
+    "ui.450": "Wähle eine Reihe und tippe auf ein Symbol, um es hinzuzufügen. Frühere Symbole stehen hier ebenfalls zur Verfügung.",
+    "ui.451": "Alle Symbole zurücksetzen",
+    "ui.452": "Abbrechen",
+    "ui.453": "Wortvorschläge und Werkzeugleiste"
   }
 }

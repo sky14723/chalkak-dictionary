@@ -434,6 +434,26 @@
     "ui.430": "Some clipboard items exceed the size limit.",
     "ui.431": "Whitespace or line breaks",
     "ui.432": "Back to keyboard",
-    "ui.433": "Report a bug / send feedback"
+    "ui.433": "Report a bug / send feedback",
+    "ui.434": "Show word suggestions",
+    "ui.435": "Edit symbols",
+    "ui.436": "Page {0}",
+    "ui.437": "Symbol row {0}",
+    "ui.438": "Add page",
+    "ui.439": "Move page earlier",
+    "ui.440": "Move page later",
+    "ui.441": "Delete page",
+    "ui.442": "Tap a symbol, then another to swap their positions. Number and function keys are fixed.",
+    "ui.443": "Destination page",
+    "ui.444": "Destination row",
+    "ui.445": "Move selected symbol",
+    "ui.446": "Remove selected symbol",
+    "ui.447": "Add symbols",
+    "ui.448": "Enter one custom symbol",
+    "ui.449": "Add custom symbol",
+    "ui.450": "Select a row, then tap a symbol to add it. Previously used symbols are also available here.",
+    "ui.451": "Reset all symbols",
+    "ui.452": "Cancel",
+    "ui.453": "Word suggestions and toolbar"
   }
 }
